@@ -27,12 +27,14 @@ class vec3 {
             e[0] += v.x();
             e[1] += v.y();
             e[2] += v.z();
+            return *this;
         }
 
         vec3& operator*=(double t){
             e[0] *= t;
             e[1] *= t;
             e[2] *= t;
+            return *this;
         }
 
         vec3& operator/=(double t) {
